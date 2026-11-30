@@ -153,6 +153,14 @@ var map = AmCharts.makeChart("world-map", {
         id: "AE", // Arab Emirates
         showAsSelected: true,
       },
+      {
+        id: "SE", // Sweden
+        showAsSelected: true,
+      },
+      {
+        id: "TN", // Tunisia
+        showAsSelected: true,
+      },
     ],
   },
   areasSettings: {
