@@ -161,6 +161,14 @@ var map = AmCharts.makeChart("world-map", {
         id: "TN", // Tunisia
         showAsSelected: true,
       },
+      {
+        id: "CH", // Switzerland
+        showAsSelected: true,
+      },
+      {
+        id: "EG", // Egypt
+        showAsSelected: true,
+      },
     ],
   },
   areasSettings: {
