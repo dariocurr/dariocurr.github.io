@@ -1,7 +1,7 @@
 version: 2
 
 # Updates merge by themselves once green (automerge.yml; github-actions ones may need a merge by
-# hand): the cooldown leaves a week for a bad release to be noticed.
+# hand). The cooldown leaves a week for a bad release to be noticed; security updates skip it.
 updates:
   - package-ecosystem: github-actions
     directory: /
