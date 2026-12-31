@@ -24,9 +24,11 @@ jobs:
       - uses: actions/checkout@main
 
       - uses: actions/setup-node@v4
+        with:
+          node-version: 22
 
       - name: install node modules
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: run tests
         run: npm test
