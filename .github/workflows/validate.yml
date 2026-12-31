@@ -4,13 +4,22 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - develop
+      - main
+  pull_request:
+    branches:
+      - main
+    types:
+      - opened
+      - ready_for_review
+      - reopened
+      - synchronize
 
 jobs:
   validate:
     permissions:
-      contents: write
+      contents: read
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@main
 
@@ -27,12 +36,3 @@ jobs:
         with:
           paths: junit.xml
           show: all
-
-      - name: merge `develop` in `main` branch
-        uses: devmasx/merge-branch@master
-        with:
-          type: now
-          from_branch: develop
-          target_branch: main
-          github_token: ${{ github.token }}
-          message: merging `develop` into `main` using github actions

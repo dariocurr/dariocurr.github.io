@@ -1,0 +1,23 @@
+name: automerge
+
+# Merges pull requests by themselves once their checks are green. The rules are in the shared workflow:
+# https://github.com/dariocurr/.github/blob/main/.github/workflows/automerge.yml
+on:
+  workflow_run:
+    workflows:
+      - validate
+    types:
+      - completed
+
+permissions:
+  actions: write
+  checks: read
+  contents: write
+  pull-requests: read
+  statuses: read
+
+jobs:
+  merge:
+    uses: dariocurr/.github/.github/workflows/automerge.yml@main
+    with:
+      start_workflows: validate.yml
