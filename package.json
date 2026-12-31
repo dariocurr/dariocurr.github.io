@@ -2,6 +2,9 @@
   "name": "dariocurr.github.io",
   "version": "0.0.1",
   "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
   "scripts": {
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage"
   },
@@ -11,9 +14,9 @@
     "jest-junit": "latest"
   },
   "overrides": {
-    "glob": "^15.0.20",
-    "minimatch": "^11.0.31",
-    "parse5": "^8.1.1"
+    "glob": ">=15.0.14",
+    "minimatch": ">=11.0.25",
+    "parse5": ">=8.1.1"
   },
   "jest": {
     "reporters": [
